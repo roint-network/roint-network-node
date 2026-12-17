@@ -1,0 +1,21 @@
+# How to cite this repository. GitHub shows it as "Cite this repository".
+cff-version: 1.2.0
+message: If you use this work, please cite it as below.
+title: "roint-network-node: network-side software for ROInt"
+type: software
+authors:
+  - given-names: "Janak Singh"
+    family-names: "Raikhola"
+    orcid: "https://orcid.org/0009-0000-7974-8107"
+    affiliation: "ROInt (Real-time Olfactory Intelligence Network)"
+  - name: "ROInt.network contributors"
+    website: "https://roint.network"
+abstract: "Reserved for network-side software around ROInt.network, starting with an independent verifier that re-checks uploads, daily datasets, and reward roots against the Peaq blockchain."
+repository-code: "https://github.com/roint-network/roint-network-node"
+url: "https://roint.network"
+license: Apache-2.0
+keywords:
+  - "verifiable data"
+  - "reproducibility"
+  - "electronic nose"
+  - "Peaq"
